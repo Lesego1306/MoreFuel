@@ -1,0 +1,129 @@
+# ================================
+# Python
+# ================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+*.log
+*.pid
+*.seed
+*.pid.lock
+
+# ================================
+# Node.js / JavaScript
+# ================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# ================================
+# React / Frontend build files
+# ================================
+build/
+dist/
+.out/
+.next/
+.nuxt/
+.cache/
+*.tsbuildinfo
+
+# ================================
+# IDE / Editor files
+# ================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ================================
+# Environment & Config files
+# ================================
+.env
+.env.local
+.env.*.local
+*.local
+config.local.*
+*.secret
+
+# ================================
+# Backend specific
+# ================================
+*.db
+*.sqlite
+*.sqlite3
+migrations/
+alembic/
+*.pyc
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# ================================
+# Frontend / React specific
+# ================================
+.eslintcache
+*.css.map
+*.js.map
+*.js.zip
+*.tgz
+
+# ================================
+# Logs and databases
+# ================================
+*.log
+*.sql
+*.sqlite
+logs/
+*.pid
+*.seed
+*.pid.lock
+
+# ================================
+# OS generated files
+# ================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.tmp
+*.bak
+*.swp
+
+# ================================
+# Project specific (MoreFuel)
+# ================================
+# Fuel delivery specific exclusions
+*.fuel_cache
+delivery_tracking_temp/
+backup_*.sql
+temp_uploads/
+*.gpx
+*.kml
