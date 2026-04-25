@@ -1,0 +1,13 @@
+{
+  "dependencies": {
+    "package_name": "^1.0.2",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "socket.io-client": "^4.8.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.8",
+    "@types/react-dom": "^19.2.3",
+    "@types/socket.io-client": "^1.4.36"
+  }
+}

@@ -1,0 +1,28 @@
+// Prisma schema for fuel-delivery (Postgres example)
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id        Int      @id @default(autoincrement())
+  email     String   @unique
+  password  String
+  role      String   @default("customer")
+  createdAt DateTime @default(now())
+}
+
+model Order {
+  id        Int      @id @default(autoincrement())
+  customer  User?    @relation(fields: [customerId], references: [id])
+  customerId Int?
+  driverId  Int?
+  liters    Int
+  address   String
+  status    String   @default("Pending")
+  createdAt DateTime @default(now())
+}
